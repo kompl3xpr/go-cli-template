@@ -1,9 +1,9 @@
 > Global Search and Replace Instructions:
-> Target | Replacement
-> ---|---
-> `Go CLI Template` | `<Your Full Project Name>`
-> `go-cli-template` | `<Your Project Identifier>`
-> `kompl3xpr` | `<Your Username or Organization Name>`
+> |Target | Replacement|
+> |---|---|
+> |`Go CLI Template` | `<Your Full Project Name>`|
+> |`go-cli-template` | `<Your Project Identifier>`|
+> |`kompl3xpr` | `<Your Username or Organization Name>`|
 
 ---
 
